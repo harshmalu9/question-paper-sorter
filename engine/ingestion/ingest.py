@@ -2,7 +2,7 @@ import zipfile
 
 from pathlib import Path
 
-from engine.ocr.pdf_loader import (
+from engine.ingestion.pdf_loader import (
     pdf_to_images as _pdf_to_images,
 )
 

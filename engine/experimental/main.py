@@ -7,51 +7,51 @@ from sentence_transformers import (
 
 from engine.ocr.ocr_processor import OCRProcessor
 
-from engine.classification.embedding_classifier import (
+from engine.experimental.classification.embedding_classifier import (
     EmbeddingClassifier
 )
 
-from engine.classification.document_type_classifier import (
+from engine.experimental.classification.document_type_classifier import (
     DocumentTypeClassifier
 )
 
-from engine.segmentation.document_boundary_detector import (
+from engine.experimental.segmentation.document_boundary_detector import (
     DocumentBoundaryDetector
 )
 
-from engine.topicing.semantic_topic_extractor import (
+from engine.experimental.topicing.semantic_topic_extractor import (
     SemanticTopicExtractor
 )
 
-from engine.organizer.page_organizer import (
+from engine.experimental.organizer.page_organizer import (
     PageOrganizer
 )
 
-from engine.pdf.pdf_batch_generator import (
+from engine.experimental.pdf.pdf_batch_generator import (
     PDFBatchGenerator
 )
 
-from engine.exporters.metadata_exporter import (
+from engine.experimental.exporters.metadata_exporter import (
     MetadataExporter
 )
 
-from engine.reporting.report_generator import (
+from engine.experimental.reporting.report_generator import (
     ReportGenerator
 )
 
-from engine.embeddings.document_embedding_generator import (
+from engine.experimental.embeddings.document_embedding_generator import (
     DocumentEmbeddingGenerator
 )
 
-from engine.embeddings.similarity import (
+from engine.experimental.embeddings.similarity import (
     cosine_similarity
 )
 
-from engine.clustering.document_clusterer import (
+from engine.experimental.clustering.document_clusterer import (
     DocumentClusterer
 )
 
-from engine.clustering.cluster_namer import (
+from engine.experimental.clustering.cluster_namer import (
     ClusterNamer
 )
 

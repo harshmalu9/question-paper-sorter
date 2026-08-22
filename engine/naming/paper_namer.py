@@ -1,5 +1,5 @@
 import re
-from engine.product.models import Group
+from engine.core.models import Group
 
 _SUBJECT_HINTS = [
     "subject",

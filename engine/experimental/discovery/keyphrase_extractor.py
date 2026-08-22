@@ -2,7 +2,7 @@ import re
 import string
 from collections import Counter
 
-from engine.discovery.topic_extractor import (
+from engine.experimental.discovery.topic_extractor import (
     ACADEMIC_STOPWORDS,
 )
 

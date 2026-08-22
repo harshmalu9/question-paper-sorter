@@ -1,7 +1,7 @@
 import json
 from dataclasses import asdict
 
-from engine.models.page_metadata import PageMetadata
+from engine.core.page_metadata import PageMetadata
 
 
 class MetadataExporter:

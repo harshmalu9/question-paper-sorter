@@ -4,7 +4,7 @@ import tempfile
 import cv2
 import easyocr
 
-from engine.preprocessing.image_preprocessor import (
+from engine.ocr.image_preprocessor import (
     ImagePreprocessor
 )
 

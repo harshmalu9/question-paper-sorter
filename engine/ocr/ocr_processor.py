@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from engine.models.page_metadata import PageMetadata
+from engine.core.page_metadata import PageMetadata
 from engine.ocr.ocr_engine import OCREngine
 
 

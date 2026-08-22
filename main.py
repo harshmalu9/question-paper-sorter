@@ -9,7 +9,7 @@ Usage:
 import argparse
 from pathlib import Path
 
-from engine.product.pipeline import process
+from engine.pipeline import process
 
 _ZIP_WARNING = (
     "[WARNING] ZIP uploads preserve image "

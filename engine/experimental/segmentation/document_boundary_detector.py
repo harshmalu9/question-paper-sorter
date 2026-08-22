@@ -1,10 +1,10 @@
 from sentence_transformers.util import cos_sim
 
-from engine.models.page_metadata import (
-    PageMetadata
+from engine.core.page_metadata import (
+    PageMetadata,
 )
 
-from engine.models.document_group import (
+from engine.experimental.models.document_group import (
     DocumentGroup
 )
 

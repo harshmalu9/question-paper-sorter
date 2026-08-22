@@ -5,7 +5,7 @@ from pathlib import Path
 
 from PIL import Image
 
-from engine.product.models import Group
+from engine.core.models import Group
 
 
 _PAGE_REORDERING_SUPPORTED = False

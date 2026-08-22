@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from engine.pdf.pdf_generator import (
+from engine.experimental.pdf.pdf_generator import (
     PDFGenerator
 )
 

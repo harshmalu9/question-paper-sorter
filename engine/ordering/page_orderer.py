@@ -1,4 +1,4 @@
-from engine.product.models import Group
+from engine.core.models import Group
 
 
 _PDF_ORDERING_CONFIDENCE = 1.0

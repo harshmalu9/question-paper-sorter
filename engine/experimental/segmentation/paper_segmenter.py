@@ -1,4 +1,4 @@
-from engine.models.paper import Paper
+from engine.experimental.models.paper import Paper
 
 
 class PaperSegmenter:

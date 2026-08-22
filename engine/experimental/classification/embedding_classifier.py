@@ -1,6 +1,6 @@
 from sentence_transformers.util import cos_sim
 
-from engine.classification.subject_loader import SubjectLoader
+from engine.experimental.classification.subject_loader import SubjectLoader
 
 
 class EmbeddingClassifier:

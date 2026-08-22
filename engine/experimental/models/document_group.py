@@ -1,6 +1,6 @@
 from dataclasses import dataclass, field
 
-from engine.models.page_metadata import PageMetadata
+from engine.core.page_metadata import PageMetadata
 
 
 @dataclass

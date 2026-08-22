@@ -2,17 +2,17 @@ from pathlib import Path
 
 from engine.ocr.ocr_processor import OCRProcessor
 
-from engine.product.ingest import load_pdf, load_zip
-from engine.product.group_detector import (
+from engine.ingestion.ingest import load_pdf, load_zip
+from engine.grouping.group_detector import (
     BoundaryDetector,
 )
-from engine.product.page_orderer import (
+from engine.ordering.page_orderer import (
     set_ordering_confidence,
 )
-from engine.product.paper_namer import (
+from engine.naming.paper_namer import (
     name_groups,
 )
-from engine.product.exporter import (
+from engine.export.exporter import (
     export_group,
     export_metadata,
 )

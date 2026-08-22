@@ -1,6 +1,6 @@
 from collections import Counter
 
-from engine.models.document_group import (
+from engine.experimental.models.document_group import (
     DocumentGroup,
 )
 

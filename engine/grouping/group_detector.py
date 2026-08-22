@@ -2,11 +2,11 @@ from sklearn.feature_extraction.text import (
     TfidfVectorizer,
 )
 
-from engine.models.page_metadata import (
+from engine.core.page_metadata import (
     PageMetadata,
 )
 
-from engine.product.models import Page, Group
+from engine.core.models import Page, Group
 
 
 BOUNDARY_KEYWORDS = {
